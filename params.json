@@ -1,0 +1,1874 @@
+{
+ "params": [
+  {
+   "key": "inst",
+   "name": "SUNSIN",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "view",
+   "name": "VIEW",
+   "options": [
+    "Main",
+    "List"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "wheel",
+   "name": "LIST",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "preset",
+   "name": "PRESET",
+   "min": 0,
+   "max": 383,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 2
+  },
+  {
+   "key": "cutoff",
+   "name": "CUTOFF",
+   "min": 0,
+   "max": 127,
+   "default": 72,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "res",
+   "name": "RESONANCE",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "morph",
+   "name": "MORPH",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "fenv",
+   "name": "ENV 1 AMT",
+   "min": 0,
+   "max": 127,
+   "default": 40,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "att1",
+   "name": "ATTACK 1",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "dec1",
+   "name": "DECAY 1",
+   "min": 0,
+   "max": 127,
+   "default": 64,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "sus1",
+   "name": "SUSTAIN 1",
+   "min": 0,
+   "max": 127,
+   "default": 64,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "rel1",
+   "name": "RELEASE 1",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "att2",
+   "name": "ATTACK 2",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "dec2",
+   "name": "DECAY 2",
+   "min": 0,
+   "max": 127,
+   "default": 127,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "sus2",
+   "name": "SUSTAIN 2",
+   "min": 0,
+   "max": 127,
+   "default": 127,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "rel2",
+   "name": "RELEASE 2",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "vca",
+   "name": "VCA AMT",
+   "min": 0,
+   "max": 127,
+   "default": 127,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "vol",
+   "name": "VOLUME",
+   "min": 0,
+   "max": 127,
+   "default": 127,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "pw1",
+   "name": "VCO 1 PW",
+   "min": 0,
+   "max": 127,
+   "default": 58,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "pw2",
+   "name": "VCO 2 PW",
+   "min": 0,
+   "max": 127,
+   "default": 58,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "tune",
+   "name": "VCO 2 TUNE",
+   "min": 0,
+   "max": 15,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "detune",
+   "name": "VCO 2 DETUNE",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "glide",
+   "name": "GLIDE",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "lv1",
+   "name": "VCO 1 LEVEL",
+   "min": 0,
+   "max": 127,
+   "default": 127,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "lv2",
+   "name": "VCO 2 LEVEL",
+   "min": 0,
+   "max": 127,
+   "default": 127,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "rlv1",
+   "name": "RCO 1 LEVEL",
+   "min": 0,
+   "max": 127,
+   "default": 127,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "rlv2",
+   "name": "RCO 2 LEVEL",
+   "min": 0,
+   "max": 127,
+   "default": 127,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "noise",
+   "name": "NOISE LEVEL",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "extin",
+   "name": "EXT IN LEVEL",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "wave1",
+   "name": "RCO 1 WAVE",
+   "min": 0,
+   "max": 251,
+   "default": 2,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "wave2",
+   "name": "RCO 2 WAVE",
+   "min": 0,
+   "max": 251,
+   "default": 2,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "fine1",
+   "name": "RCO 1 FINE",
+   "min": -128,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "fine2",
+   "name": "RCO 2 FINE",
+   "min": -128,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "rfm",
+   "name": "RCO 1 TO 2 FM",
+   "min": 0,
+   "max": 250,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "start",
+   "name": "SAMPLE START",
+   "min": 0,
+   "max": 251,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "loop",
+   "name": "LOOP START",
+   "min": 0,
+   "max": 251,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "floop",
+   "name": "FINE LOOP",
+   "min": 0,
+   "max": 255,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "pole1",
+   "name": "POLE 1",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "pole2",
+   "name": "POLE 2",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "pole3",
+   "name": "POLE 3",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "pole4",
+   "name": "POLE 4",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "key",
+   "name": "KEY TRACK",
+   "min": 0,
+   "max": 127,
+   "default": 64,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "spd1",
+   "name": "LFO 1 SPEED",
+   "min": 0,
+   "max": 127,
+   "default": 32,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "dly1",
+   "name": "LFO 1 DELAY",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "spd2",
+   "name": "LFO 2 SPEED",
+   "min": 0,
+   "max": 127,
+   "default": 32,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "dly2",
+   "name": "LFO 2 DELAY",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "panlfo",
+   "name": "PAN LFO",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "panst",
+   "name": "PAN STEREO",
+   "min": 0,
+   "max": 255,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "amt1",
+   "name": "R1 AMOUNT",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "amt2",
+   "name": "R2 AMOUNT",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "amt3",
+   "name": "R3 AMOUNT",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "amt4",
+   "name": "R4 AMOUNT",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "camt1",
+   "name": "CTRL 1 AMOUNT",
+   "min": -128,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "camt2",
+   "name": "CTRL 2 AMOUNT",
+   "min": -128,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "camt3",
+   "name": "CTRL 3 AMOUNT",
+   "min": -128,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "camt4",
+   "name": "CTRL 4 AMOUNT",
+   "min": -128,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "vamt1",
+   "name": "VELO 1 AMOUNT",
+   "min": -128,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "vamt2",
+   "name": "VELO 2 AMOUNT",
+   "min": -128,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "vamt3",
+   "name": "VELO 3 AMOUNT",
+   "min": -128,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "vamt4",
+   "name": "VELO 4 AMOUNT",
+   "min": -128,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "vamt5",
+   "name": "VELO 5 AMOUNT",
+   "min": -128,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "vamt6",
+   "name": "VELO 6 AMOUNT",
+   "min": -128,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "vamt7",
+   "name": "VELO 7 AMOUNT",
+   "min": -128,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "vamt8",
+   "name": "VELO 8 AMOUNT",
+   "min": -128,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "vw1",
+   "name": "VCO 1 WAVE",
+   "options": [
+    "SAW",
+    "PULSE"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "vw2",
+   "name": "VCO 2 WAVE",
+   "options": [
+    "SAW",
+    "PULSE"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "restart",
+   "name": "VCO 1 RESTART",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "sync",
+   "name": "VCO 2 SYNC",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "oct1",
+   "name": "VCO 1 OCTAVE",
+   "options": [
+    "32'",
+    "16'",
+    "8'",
+    "4'",
+    "2'"
+   ],
+   "default": 1,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "oct2",
+   "name": "VCO 2 OCTAVE",
+   "options": [
+    "32'",
+    "16'",
+    "8'",
+    "4'",
+    "2'"
+   ],
+   "default": 1,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "glon",
+   "name": "GLIDE ON",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "pink",
+   "name": "PINK NOISE",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 1,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "keym",
+   "name": "KEY MODE",
+   "options": [
+    "PO CYC",
+    "PO FIX",
+    "MO RTR",
+    "MO LEG"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "glm",
+   "name": "GLIDE MODE",
+   "options": [
+    "NORMAL",
+    "FINGER",
+    "AUTO",
+    "GLISS"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "out",
+   "name": "OUTPUT",
+   "options": [
+    "MIX",
+    "OUT 1",
+    "OUT 2",
+    "OUT 3",
+    "OUT 4",
+    "OUT 5",
+    "OUT 6",
+    "OUT 7",
+    "OUT 8"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "wbank",
+   "name": "WAVE BANK",
+   "options": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "roct1",
+   "name": "RCO 1 OCTAVE",
+   "options": [
+    "-1 OCT",
+    "0 OCT",
+    "+1 OCT"
+   ],
+   "default": 1,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "roct2",
+   "name": "RCO 2 OCTAVE",
+   "options": [
+    "-1 OCT",
+    "0 OCT",
+    "+1 OCT"
+   ],
+   "default": 1,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "lrng1",
+   "name": "RCO 1 LOOP",
+   "min": 0,
+   "max": 255,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "lrng2",
+   "name": "RCO 2 LOOP",
+   "min": 0,
+   "max": 255,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "lp1",
+   "name": "POLE 1 TYPE",
+   "options": [
+    "HP",
+    "LP"
+   ],
+   "default": 1,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "lp2",
+   "name": "POLE 2 TYPE",
+   "options": [
+    "HP",
+    "LP"
+   ],
+   "default": 1,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "lp3",
+   "name": "POLE 3 TYPE",
+   "options": [
+    "HP",
+    "LP"
+   ],
+   "default": 1,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "lp4",
+   "name": "POLE 4 TYPE",
+   "options": [
+    "HP",
+    "LP"
+   ],
+   "default": 1,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "slope",
+   "name": "FILTER MODE",
+   "options": [
+    "2-POLE",
+    "4-POLE"
+   ],
+   "default": 1,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "inv",
+   "name": "ENV 1 INVERT",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "lw1",
+   "name": "LFO 1 WAVE",
+   "options": [
+    "SAW DN",
+    "SAW UP",
+    "TRI",
+    "SQR",
+    "S&H"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "lkey1",
+   "name": "LFO 1 KEY",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "lfast1",
+   "name": "LFO 1 FAST",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "lclk1",
+   "name": "LFO 1 CLOCK",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "lw2",
+   "name": "LFO 2 WAVE",
+   "options": [
+    "SAW DN",
+    "SAW UP",
+    "TRI",
+    "SQR",
+    "S&H"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "lkey2",
+   "name": "LFO 2 KEY",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "lfast2",
+   "name": "LFO 2 FAST",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "lclk2",
+   "name": "LFO 2 CLOCK",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "clkdiv",
+   "name": "CLOCK DIVIDE",
+   "options": [
+    "32TH",
+    "16TH",
+    "16T-3",
+    "8TH",
+    "8TH*",
+    "4TH",
+    "1/2",
+    "1/1"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "arpdiv",
+   "name": "ARP DIVIDE",
+   "min": 0,
+   "max": 234,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "r1s1",
+   "name": "R1 SOURCE 1",
+   "options": [
+    "OFF",
+    "VCO1 SAW",
+    "VCO1 PLS",
+    "RCO1",
+    "ENV1",
+    "VCO1 KEY",
+    "VCO1 PV",
+    "NOISE",
+    "LFO1"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "r1s2",
+   "name": "R1 SOURCE 2",
+   "options": [
+    "OFF",
+    "VCO2 SAW",
+    "VCO2 PLS",
+    "RCO2",
+    "ENV2",
+    "VCO2 KEY",
+    "VCO2 PV",
+    "EXT IN",
+    "LFO2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "r1mod",
+   "name": "R1 MODIFIER",
+   "options": [
+    "OFF",
+    "CONST",
+    "VCO1 SAW",
+    "VCO2 PLS",
+    "ENV1",
+    "ENV2",
+    "RCO1",
+    "LFO1",
+    "LFO2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "r1dst",
+   "name": "R1 DEST",
+   "options": [
+    "OFF",
+    "VCO1 FM",
+    "VCO2 FM",
+    "VCO1 PW",
+    "VCO2 PW",
+    "CUTOFF",
+    "RESO",
+    "VCF IN",
+    "VCA AM"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "r2s1",
+   "name": "R2 SOURCE 1",
+   "options": [
+    "OFF",
+    "VCO1 SAW",
+    "VCO1 PLS",
+    "RCO1",
+    "ENV1",
+    "VCO1 KEY",
+    "VCO1 PV",
+    "NOISE",
+    "LFO1"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "r2s2",
+   "name": "R2 SOURCE 2",
+   "options": [
+    "OFF",
+    "VCO2 SAW",
+    "VCO2 PLS",
+    "RCO2",
+    "ENV2",
+    "VCO2 KEY",
+    "VCO2 PV",
+    "EXT IN",
+    "LFO2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "r2mod",
+   "name": "R2 MODIFIER",
+   "options": [
+    "OFF",
+    "CONST",
+    "VCO1 SAW",
+    "VCO2 PLS",
+    "ENV1",
+    "ENV2",
+    "RCO1",
+    "LFO1",
+    "LFO2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "r2dst",
+   "name": "R2 DEST",
+   "options": [
+    "OFF",
+    "VCO1 FM",
+    "VCO2 FM",
+    "VCO1 PW",
+    "VCO2 PW",
+    "CUTOFF",
+    "RESO",
+    "VCF IN",
+    "VCA AM"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "r3s1",
+   "name": "R3 SOURCE 1",
+   "options": [
+    "OFF",
+    "VCO1 SAW",
+    "VCO1 PLS",
+    "RCO1",
+    "ENV1",
+    "VCO1 KEY",
+    "VCO1 PV",
+    "NOISE",
+    "LFO1"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "r3s2",
+   "name": "R3 SOURCE 2",
+   "options": [
+    "OFF",
+    "VCO2 SAW",
+    "VCO2 PLS",
+    "RCO2",
+    "ENV2",
+    "VCO2 KEY",
+    "VCO2 PV",
+    "EXT IN",
+    "LFO2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "r3mod",
+   "name": "R3 MODIFIER",
+   "options": [
+    "OFF",
+    "CONST",
+    "VCO1 SAW",
+    "VCO2 PLS",
+    "ENV1",
+    "ENV2",
+    "RCO1",
+    "LFO1",
+    "LFO2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "r3dst",
+   "name": "R3 DEST",
+   "options": [
+    "OFF",
+    "VCO1 FM",
+    "VCO2 FM",
+    "VCO1 PW",
+    "VCO2 PW",
+    "CUTOFF",
+    "RESO",
+    "VCF IN",
+    "VCA AM"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "r4s1",
+   "name": "R4 SOURCE 1",
+   "options": [
+    "OFF",
+    "VCO1 SAW",
+    "VCO1 PLS",
+    "RCO1",
+    "ENV1",
+    "VCO1 KEY",
+    "VCO1 PV",
+    "NOISE",
+    "LFO1"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "r4s2",
+   "name": "R4 SOURCE 2",
+   "options": [
+    "OFF",
+    "VCO2 SAW",
+    "VCO2 PLS",
+    "RCO2",
+    "ENV2",
+    "VCO2 KEY",
+    "VCO2 PV",
+    "EXT IN",
+    "LFO2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "r4mod",
+   "name": "R4 MODIFIER",
+   "options": [
+    "OFF",
+    "CONST",
+    "VCO1 SAW",
+    "VCO2 PLS",
+    "ENV1",
+    "ENV2",
+    "RCO1",
+    "LFO1",
+    "LFO2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "r4dst",
+   "name": "R4 DEST",
+   "options": [
+    "OFF",
+    "VCO1 FM",
+    "VCO2 FM",
+    "VCO1 PW",
+    "VCO2 PW",
+    "CUTOFF",
+    "RESO",
+    "VCF IN",
+    "VCA AM"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "csrc1",
+   "name": "CTRL 1 SOURCE",
+   "min": 0,
+   "max": 130,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "cdst1",
+   "name": "CTRL 1 DEST",
+   "options": [
+    "VCO1 PI",
+    "VCO2 PI",
+    "RCO1 PI",
+    "RCO2 PI",
+    "VCO1 PW",
+    "VCO2 PW",
+    "VCO1 LV",
+    "VCO2 LV",
+    "NOISE",
+    "RCO1 LV",
+    "RCO2 LV",
+    "ATT 1",
+    "DEC 1",
+    "SUS 1",
+    "REL 1",
+    "ATT 2",
+    "DEC 2",
+    "SUS 2",
+    "REL 2",
+    "CUTOFF",
+    "POLE 1",
+    "POLE 2",
+    "POLE 3",
+    "POLE 4",
+    "ENV 1",
+    "RES",
+    "VCA",
+    "R1 AMT",
+    "R2 AMT",
+    "R3 AMT",
+    "KEY",
+    "R4 AMT"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "ccrv1",
+   "name": "CTRL 1 CURVE",
+   "options": [
+    "LIN",
+    "LOG",
+    "EXP1",
+    "EXP2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "csrc2",
+   "name": "CTRL 2 SOURCE",
+   "min": 0,
+   "max": 130,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "cdst2",
+   "name": "CTRL 2 DEST",
+   "options": [
+    "VCO1 PI",
+    "VCO2 PI",
+    "RCO1 PI",
+    "RCO2 PI",
+    "VCO1 PW",
+    "VCO2 PW",
+    "VCO1 LV",
+    "VCO2 LV",
+    "NOISE",
+    "RCO1 LV",
+    "RCO2 LV",
+    "ATT 1",
+    "DEC 1",
+    "SUS 1",
+    "REL 1",
+    "ATT 2",
+    "DEC 2",
+    "SUS 2",
+    "REL 2",
+    "CUTOFF",
+    "POLE 1",
+    "POLE 2",
+    "POLE 3",
+    "POLE 4",
+    "ENV 1",
+    "RES",
+    "VCA",
+    "R1 AMT",
+    "R2 AMT",
+    "R3 AMT",
+    "KEY",
+    "R4 AMT"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "ccrv2",
+   "name": "CTRL 2 CURVE",
+   "options": [
+    "LIN",
+    "LOG",
+    "EXP1",
+    "EXP2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "csrc3",
+   "name": "CTRL 3 SOURCE",
+   "min": 0,
+   "max": 130,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "cdst3",
+   "name": "CTRL 3 DEST",
+   "options": [
+    "VCO1 PI",
+    "VCO2 PI",
+    "RCO1 PI",
+    "RCO2 PI",
+    "VCO1 PW",
+    "VCO2 PW",
+    "VCO1 LV",
+    "VCO2 LV",
+    "NOISE",
+    "RCO1 LV",
+    "RCO2 LV",
+    "ATT 1",
+    "DEC 1",
+    "SUS 1",
+    "REL 1",
+    "ATT 2",
+    "DEC 2",
+    "SUS 2",
+    "REL 2",
+    "CUTOFF",
+    "POLE 1",
+    "POLE 2",
+    "POLE 3",
+    "POLE 4",
+    "ENV 1",
+    "RES",
+    "VCA",
+    "R1 AMT",
+    "R2 AMT",
+    "R3 AMT",
+    "KEY",
+    "R4 AMT"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "ccrv3",
+   "name": "CTRL 3 CURVE",
+   "options": [
+    "LIN",
+    "LOG",
+    "EXP1",
+    "EXP2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "csrc4",
+   "name": "CTRL 4 SOURCE",
+   "min": 0,
+   "max": 130,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "cdst4",
+   "name": "CTRL 4 DEST",
+   "options": [
+    "VCO1 PI",
+    "VCO2 PI",
+    "RCO1 PI",
+    "RCO2 PI",
+    "VCO1 PW",
+    "VCO2 PW",
+    "VCO1 LV",
+    "VCO2 LV",
+    "NOISE",
+    "RCO1 LV",
+    "RCO2 LV",
+    "ATT 1",
+    "DEC 1",
+    "SUS 1",
+    "REL 1",
+    "ATT 2",
+    "DEC 2",
+    "SUS 2",
+    "REL 2",
+    "CUTOFF",
+    "POLE 1",
+    "POLE 2",
+    "POLE 3",
+    "POLE 4",
+    "ENV 1",
+    "RES",
+    "VCA",
+    "R1 AMT",
+    "R2 AMT",
+    "R3 AMT",
+    "KEY",
+    "R4 AMT"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "ccrv4",
+   "name": "CTRL 4 CURVE",
+   "options": [
+    "LIN",
+    "LOG",
+    "EXP1",
+    "EXP2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "vdst1",
+   "name": "VELO 1 DEST",
+   "options": [
+    "VCO1 PI",
+    "VCO2 PI",
+    "RCO1 PI",
+    "RCO2 PI",
+    "VCO1 PW",
+    "VCO2 PW",
+    "VCO1 LV",
+    "VCO2 LV",
+    "NOISE",
+    "RCO1 LV",
+    "RCO2 LV",
+    "ATT 1",
+    "DEC 1",
+    "SUS 1",
+    "REL 1",
+    "ATT 2",
+    "DEC 2",
+    "SUS 2",
+    "REL 2",
+    "CUTOFF",
+    "POLE 1",
+    "POLE 2",
+    "POLE 3",
+    "POLE 4",
+    "ENV 1",
+    "RES",
+    "VCA",
+    "R1 AMT",
+    "R2 AMT",
+    "R3 AMT",
+    "KEY",
+    "R4 AMT"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "vcrv1",
+   "name": "VELO 1 CURVE",
+   "options": [
+    "LIN",
+    "LOG",
+    "EXP1",
+    "EXP2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "vdst2",
+   "name": "VELO 2 DEST",
+   "options": [
+    "VCO1 PI",
+    "VCO2 PI",
+    "RCO1 PI",
+    "RCO2 PI",
+    "VCO1 PW",
+    "VCO2 PW",
+    "VCO1 LV",
+    "VCO2 LV",
+    "NOISE",
+    "RCO1 LV",
+    "RCO2 LV",
+    "ATT 1",
+    "DEC 1",
+    "SUS 1",
+    "REL 1",
+    "ATT 2",
+    "DEC 2",
+    "SUS 2",
+    "REL 2",
+    "CUTOFF",
+    "POLE 1",
+    "POLE 2",
+    "POLE 3",
+    "POLE 4",
+    "ENV 1",
+    "RES",
+    "VCA",
+    "R1 AMT",
+    "R2 AMT",
+    "R3 AMT",
+    "KEY",
+    "R4 AMT"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "vcrv2",
+   "name": "VELO 2 CURVE",
+   "options": [
+    "LIN",
+    "LOG",
+    "EXP1",
+    "EXP2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "vdst3",
+   "name": "VELO 3 DEST",
+   "options": [
+    "VCO1 PI",
+    "VCO2 PI",
+    "RCO1 PI",
+    "RCO2 PI",
+    "VCO1 PW",
+    "VCO2 PW",
+    "VCO1 LV",
+    "VCO2 LV",
+    "NOISE",
+    "RCO1 LV",
+    "RCO2 LV",
+    "ATT 1",
+    "DEC 1",
+    "SUS 1",
+    "REL 1",
+    "ATT 2",
+    "DEC 2",
+    "SUS 2",
+    "REL 2",
+    "CUTOFF",
+    "POLE 1",
+    "POLE 2",
+    "POLE 3",
+    "POLE 4",
+    "ENV 1",
+    "RES",
+    "VCA",
+    "R1 AMT",
+    "R2 AMT",
+    "R3 AMT",
+    "KEY",
+    "R4 AMT"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "vcrv3",
+   "name": "VELO 3 CURVE",
+   "options": [
+    "LIN",
+    "LOG",
+    "EXP1",
+    "EXP2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "vdst4",
+   "name": "VELO 4 DEST",
+   "options": [
+    "VCO1 PI",
+    "VCO2 PI",
+    "RCO1 PI",
+    "RCO2 PI",
+    "VCO1 PW",
+    "VCO2 PW",
+    "VCO1 LV",
+    "VCO2 LV",
+    "NOISE",
+    "RCO1 LV",
+    "RCO2 LV",
+    "ATT 1",
+    "DEC 1",
+    "SUS 1",
+    "REL 1",
+    "ATT 2",
+    "DEC 2",
+    "SUS 2",
+    "REL 2",
+    "CUTOFF",
+    "POLE 1",
+    "POLE 2",
+    "POLE 3",
+    "POLE 4",
+    "ENV 1",
+    "RES",
+    "VCA",
+    "R1 AMT",
+    "R2 AMT",
+    "R3 AMT",
+    "KEY",
+    "R4 AMT"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "vcrv4",
+   "name": "VELO 4 CURVE",
+   "options": [
+    "LIN",
+    "LOG",
+    "EXP1",
+    "EXP2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "vdst5",
+   "name": "VELO 5 DEST",
+   "options": [
+    "VCO1 PI",
+    "VCO2 PI",
+    "RCO1 PI",
+    "RCO2 PI",
+    "VCO1 PW",
+    "VCO2 PW",
+    "VCO1 LV",
+    "VCO2 LV",
+    "NOISE",
+    "RCO1 LV",
+    "RCO2 LV",
+    "ATT 1",
+    "DEC 1",
+    "SUS 1",
+    "REL 1",
+    "ATT 2",
+    "DEC 2",
+    "SUS 2",
+    "REL 2",
+    "CUTOFF",
+    "POLE 1",
+    "POLE 2",
+    "POLE 3",
+    "POLE 4",
+    "ENV 1",
+    "RES",
+    "VCA",
+    "R1 AMT",
+    "R2 AMT",
+    "R3 AMT",
+    "KEY",
+    "R4 AMT"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "vcrv5",
+   "name": "VELO 5 CURVE",
+   "options": [
+    "LIN",
+    "LOG",
+    "EXP1",
+    "EXP2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "vdst6",
+   "name": "VELO 6 DEST",
+   "options": [
+    "VCO1 PI",
+    "VCO2 PI",
+    "RCO1 PI",
+    "RCO2 PI",
+    "VCO1 PW",
+    "VCO2 PW",
+    "VCO1 LV",
+    "VCO2 LV",
+    "NOISE",
+    "RCO1 LV",
+    "RCO2 LV",
+    "ATT 1",
+    "DEC 1",
+    "SUS 1",
+    "REL 1",
+    "ATT 2",
+    "DEC 2",
+    "SUS 2",
+    "REL 2",
+    "CUTOFF",
+    "POLE 1",
+    "POLE 2",
+    "POLE 3",
+    "POLE 4",
+    "ENV 1",
+    "RES",
+    "VCA",
+    "R1 AMT",
+    "R2 AMT",
+    "R3 AMT",
+    "KEY",
+    "R4 AMT"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "vcrv6",
+   "name": "VELO 6 CURVE",
+   "options": [
+    "LIN",
+    "LOG",
+    "EXP1",
+    "EXP2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "vdst7",
+   "name": "VELO 7 DEST",
+   "options": [
+    "VCO1 PI",
+    "VCO2 PI",
+    "RCO1 PI",
+    "RCO2 PI",
+    "VCO1 PW",
+    "VCO2 PW",
+    "VCO1 LV",
+    "VCO2 LV",
+    "NOISE",
+    "RCO1 LV",
+    "RCO2 LV",
+    "ATT 1",
+    "DEC 1",
+    "SUS 1",
+    "REL 1",
+    "ATT 2",
+    "DEC 2",
+    "SUS 2",
+    "REL 2",
+    "CUTOFF",
+    "POLE 1",
+    "POLE 2",
+    "POLE 3",
+    "POLE 4",
+    "ENV 1",
+    "RES",
+    "VCA",
+    "R1 AMT",
+    "R2 AMT",
+    "R3 AMT",
+    "KEY",
+    "R4 AMT"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "vcrv7",
+   "name": "VELO 7 CURVE",
+   "options": [
+    "LIN",
+    "LOG",
+    "EXP1",
+    "EXP2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "vdst8",
+   "name": "VELO 8 DEST",
+   "options": [
+    "VCO1 PI",
+    "VCO2 PI",
+    "RCO1 PI",
+    "RCO2 PI",
+    "VCO1 PW",
+    "VCO2 PW",
+    "VCO1 LV",
+    "VCO2 LV",
+    "NOISE",
+    "RCO1 LV",
+    "RCO2 LV",
+    "ATT 1",
+    "DEC 1",
+    "SUS 1",
+    "REL 1",
+    "ATT 2",
+    "DEC 2",
+    "SUS 2",
+    "REL 2",
+    "CUTOFF",
+    "POLE 1",
+    "POLE 2",
+    "POLE 3",
+    "POLE 4",
+    "ENV 1",
+    "RES",
+    "VCA",
+    "R1 AMT",
+    "R2 AMT",
+    "R3 AMT",
+    "KEY",
+    "R4 AMT"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "vcrv8",
+   "name": "VELO 8 CURVE",
+   "options": [
+    "LIN",
+    "LOG",
+    "EXP1",
+    "EXP2"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  }
+ ]
+}

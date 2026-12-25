@@ -1,0 +1,19 @@
+# SUNSIN: the original Sunbox engine (upstream/) and the port's own engine crate.
+[workspace]
+resolver = "3"
+members = ["upstream/sunbox-core", "plugin"]
+exclude = ["upstream/cb-spmp", "upstream/exco"]
+[workspace.package]
+edition = "2024"
+rust-version = "1.97"
+license = "MIT OR Apache-2.0"
+[workspace.dependencies]
+cb-spmp = { package = "cb-spmp-handover", path = "upstream/cb-spmp" }
+exco = { path = "upstream/exco" }
+[workspace.lints.clippy]
+all = "allow"
+[profile.release]
+lto = "thin"
+codegen-units = 1
+opt-level = 3
+panic = "unwind"

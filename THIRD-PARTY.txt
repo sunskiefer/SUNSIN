@@ -1,0 +1,12 @@
+SUNSIN contains work by others. Each part keeps its own licence.
+
+Sunbox (upstream/sunbox-core, upstream/wav_rom.rs, art/wire.z, the design)   MIT OR Apache-2.0   Copyright (c) 2026 Zerosize Audio   https://github.com/zerosize-audio/sunbox
+  Commit in upstream/COMMIT. Changed for this port: src/bus.rs, vcf.rs, voice.rs, engine.rs, lib.rs; added: src/duo.rs, examples/duo.rs (two-core sound).
+cb-spmp (upstream/cb-spmp)   MIT OR Apache-2.0   Zerosize Audio   commit in upstream/cb-spmp/COMMIT
+exco (upstream/exco)   MIT   Zerosize Audio   commit in upstream/exco/COMMIT
+MPC plugin wrapper and release tools (third_party)   MIT   Copyright (c) 2026 sd88me and contributors
+Geist and Geist Mono (art/*.ttf)   SIL Open Font License 1.1, text in art/OFL.txt
+Rust standard library   MIT OR Apache-2.0
+
+Licence texts: LICENSE-MIT, LICENSE-APACHE, and beside each part in the source.
+JoMoX's operating system, presets and waves are not included.
